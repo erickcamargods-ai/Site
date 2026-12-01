@@ -237,3 +237,11 @@ img.retrato{display:block;width:240px;height:auto;padding:0;object-fit:cover}
   .arco,.arco b,.arco span,.arco::before,.area-x,.area-det,.mais::after{transition:none}
   .arco:hover,.arco:focus-visible,.arco.ativo,.area-x:hover{transform:none}
 }
+/* tabela dentro da caixa do documento */
+.papel.tabela{gap:10px}
+.tabela-rolagem{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.papel table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.5}
+.papel caption{text-align:left;font-family:var(--display);font-size:18px;padding-bottom:8px}
+.papel th,.papel td{border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:10px 12px 10px 0;text-align:left;vertical-align:top}
+.papel thead th{font:600 13px/1.4 var(--sans);border-top:0;color:var(--ink-muted)}
+.papel tbody th{font-weight:600;white-space:nowrap}
