@@ -7,7 +7,7 @@
 <title>Contato · Érick Camargo Advogado</title>
 <meta name="description" content="Contato profissional.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Hanken+Grotesk:wght@400;500;600&family=DM+Mono:wght@400&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=202612010241">
+<link rel="stylesheet" href="../assets/style.css?v=202612021200">
 <link rel="stylesheet" href="../assets/motion.css?v=202612010241">
 <script src="../assets/tema.js?v=202612010241"></script>
 <link rel="canonical" href="https://erickcamargo.adv.br/contato/">
@@ -24,12 +24,37 @@
 
 <section class="container page-head"><span class="label">Contato</span><h1 style="margin-top:12px">Contato</h1><p>Para consultas profissionais sobre contratações públicas, consumidor ou serviços regulados.</p></section>
 <section class="container section narrow"><div class="stack">
-<p>Os canais de contato serão publicados em breve.</p>
+<p>Conte em poucas linhas o que aconteceu. A resposta vem pelo e-mail ou telefone que você informar, em geral em até dois dias úteis.</p>
+<form class="contato-form" id="contato-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+<input type="hidden" name="access_key" value="dad40986-447c-4b8d-bfbd-667d5143f72e">
+<input type="hidden" name="subject" value="Novo contato pelo site erickcamargo.adv.br">
+<input type="hidden" name="from_name" value="Site erickcamargo.adv.br">
+<input type="checkbox" name="botcheck" class="cf-isca" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="cf-linha">
+<label class="cf-campo"><span>Nome</span><input type="text" name="nome" autocomplete="name" required maxlength="120"></label>
+<label class="cf-campo"><span>E-mail</span><input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+</div>
+<div class="cf-linha">
+<label class="cf-campo"><span>Telefone <small>(opcional)</small></span><input type="tel" name="telefone" autocomplete="tel" maxlength="30"></label>
+<label class="cf-campo"><span>Cidade e estado</span><input type="text" name="cidade" autocomplete="address-level2" required maxlength="80"></label>
+</div>
+<label class="cf-campo"><span>Assunto</span><select name="assunto" required>
+<option value="">Escolha</option>
+<option>Licitações e contratos públicos</option>
+<option>Direito administrativo</option>
+<option>Direito bancário</option>
+<option>Consumidor e serviços regulados</option>
+<option>Outro assunto</option>
+</select></label>
+<label class="cf-campo"><span>O que aconteceu</span><textarea name="mensagem" rows="7" required maxlength="4000" aria-describedby="cf-dica"></textarea><small id="cf-dica">Descreva os fatos e as datas principais. Não envie senhas, dados bancários completos nem documentos sigilosos.</small></label>
+<label class="cf-aceite"><input type="checkbox" name="ciencia_privacidade" value="sim" required><span>Li a <a href="/privacidade/">política de privacidade</a> e sei que os dados enviados serão usados para responder a este contato.</span></label>
+<div class="cf-envio"><button class="btn" type="submit">Enviar mensagem</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+</form>
 <div class="redes"><span class="label">Vídeos</span>
 <a class="rede" href="https://www.tiktok.com/@erickcamargoadv" rel="noopener me" aria-label="Érick Camargo no TikTok (@erickcamargoadv)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>@erickcamargoadv</span></a>
 </div>
-<p><strong>Atendimento:</strong> Belo Horizonte (MG), presencial e on-line</p>
-<p class="muted">O envio de mensagem não estabelece relação cliente-advogado. Não envie documentos sigilosos antes do primeiro contato.</p>
+<p style="margin-top:12px"><strong>Atendimento:</strong> on-line, para todo o Brasil. Em Belo Horizonte (MG), também é possível combinar uma reunião presencial.</p>
+<p class="muted">O envio de mensagem não estabelece relação cliente-advogado nem garante a aceitação do caso.</p>
 </div></section>
 </main>
 <footer class="site-footer"><div class="container">
@@ -37,6 +62,7 @@
 <nav aria-label="Rodapé"><a href="/artigos/">Artigos</a><a href="/atuacao/">Atuação</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><a href="/privacidade/">Privacidade</a></nav>
 <p class="direitos">© 2026 Érick Camargo. Todos os direitos reservados. Os textos deste site são protegidos pela Lei 9.610/1998. É permitida a citação de trechos com indicação do autor e link para a página original; a reprodução integral depende de autorização.</p>
 </div></footer>
+<script src="../assets/contato.js?v=202612021200"></script>
 <script src="../assets/busca.js?v=202612010241"></script>
 <script src="../assets/motion.js?v=202612010241"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "996908efe8114d84814edd212792489f"}'></script><!-- End Cloudflare Web Analytics -->
