@@ -262,3 +262,5 @@ img.retrato{display:block;width:240px;height:auto;padding:0;object-fit:cover}
 .cf-status{margin:0;font-size:14px;color:var(--ataide)}
 .cf-status.erro{color:#a2402f}
 .cf-isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.em-video{border:1px solid var(--line);background:var(--ceu-soft);padding:16px 18px;display:grid;gap:6px;font-size:15.5px}
+.em-video a{color:inherit;text-decoration:underline;text-underline-offset:3px}
