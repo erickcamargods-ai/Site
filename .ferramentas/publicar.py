@@ -28,6 +28,8 @@ for f in sorted(glob.glob(dst+'/**/index.html',recursive=True)):
     desc=html.unescape(re.search(r'<meta name="description" content="([^"]*)"',s).group(1))
     artigo='"@type": "Article"' in s or '"@type":"Article"' in s
     img=base+('assets/erick-camargo-perfil-lateral.jpg')
+    capa=os.path.join(dst,'assets','capas',rel.rstrip('/').split('/')[-1]+'.png')
+    if rel.startswith('artigos/') and rel!='artigos/' and os.path.exists(capa): img=base+'assets/capas/'+rel.rstrip('/').split('/')[-1]+'.png'  # capa do artigo (gerar_capa.js)
     extra=f'<link rel="canonical" href="{url}">\n'
     extra+=f'<link rel="icon" href="{base}favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="{base}assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="{base}assets/favicon-192.png"><link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png"><meta name="theme-color" content="#3e6488">\n'
     if 'og:title' not in s:
