@@ -27,7 +27,7 @@ for f in sorted(glob.glob(dst+'/**/index.html',recursive=True)):
     titulo=html.unescape(re.search(r'<title>(.*?)</title>',s).group(1))
     desc=html.unescape(re.search(r'<meta name="description" content="([^"]*)"',s).group(1))
     artigo='"@type": "Article"' in s or '"@type":"Article"' in s
-    img=base+('assets/erick-camargo-perfil-lateral.jpg')
+    img=base+'assets/capas/site.png'  # capa institucional 1200x630 (gerar_capa.js, slug "site")
     capa=os.path.join(dst,'assets','capas',rel.rstrip('/').split('/')[-1]+'.png')
     if rel.startswith('artigos/') and rel!='artigos/' and os.path.exists(capa): img=base+'assets/capas/'+rel.rstrip('/').split('/')[-1]+'.png'  # capa do artigo (gerar_capa.js)
     extra=f'<link rel="canonical" href="{url}">\n'
